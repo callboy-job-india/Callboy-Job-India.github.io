@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://callboy-job-india.github.io/sitemap.xml
